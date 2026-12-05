@@ -7,12 +7,12 @@ Welcome to the US Money Reserve Infrastructure organization.
 
 | Metal | Spot Price (USD/oz) | 
 |-------|---------------------|
-| 🥇 **Gold** | $3767.895 |
-| 🥈 **Silver** | $46.1675 |
-| 💎 **Platinum** | $1373.005 |
-| 💠 **Palladium** | $974.054 |
+| 🥇 **Gold** | $3795.535 |
+| 🥈 **Silver** | $46.3475 |
+| 💎 **Platinum** | $1379.15 |
+| 💠 **Palladium** | $964.025 |
 
-*Last updated: 2026-12-04 18:53:16 UTC (via GoldAPI)*
+*Last updated: 2026-12-05 20:14:44 UTC (via GoldAPI)*
 
 ---
 <!-- METALS_PRICES_END -->
