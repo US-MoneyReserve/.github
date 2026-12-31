@@ -12,7 +12,7 @@ Welcome to the US Money Reserve Infrastructure organization.
 | 💎 **Platinum** | $1376.23 |
 | 💠 **Palladium** | $899.72 |
 
-*Last updated: 2026-12-31 14:13:44 UTC (via MetalpriceAPI)*
+*Last updated: 2026-12-31 23:22:31 UTC (via MetalpriceAPI)*
 
 ---
 <!-- METALS_PRICES_END -->
